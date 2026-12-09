@@ -1,0 +1,7 @@
+Based on your topic and given file perform your analysis and produce a comprehensive report  (up to 10 pages, all included).
+
+- Graphical displays illustrating the understanding of the particular cases, when applicable, will be valued. 
+
+- Do not include the R code in your report. Include only the results of your analysis. 
+
+- Comment and interpret in detail the results. 
