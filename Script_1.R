@@ -57,6 +57,7 @@ sd(fish$NO3)
 sd(fish$SO4)
 sd(fish$Temp)
 
+
 ####################################################################################
 
 #-------------------- Histogram: distribution of Pumpkinseed -----------------------
@@ -87,6 +88,9 @@ abline(v = median(fish$Pumpkinseed), col = "lightpink", lty = 2, lwd = 2)
 #lettering aesthetics
 par(family = "serif") 
 
+
+########### Observed counts against each predictor ##################
+
 plot(Pumpkinseed ~ Acerage, data = fish,
      main = "A. Pumpkinseed Abundance vs. Drainage Area",
      xlab = "Drainage area (acres)", ylab = "Pumpkinseed per 75 m section")
@@ -111,3 +115,7 @@ plot(Pumpkinseed ~ Temp, data = fish,
      main = "F. Pumpkinseed Abundance vs. Water Temperature",
      xlab = "Water temperature (°C)", ylab = "Pumpkinseed per 75 m section")
 
+
+# CONCLUSION: Each point is one section. These plots show unadjusted relationships. 
+# The very large counts occur in sections with different combinations of habitat 
+# measurements
