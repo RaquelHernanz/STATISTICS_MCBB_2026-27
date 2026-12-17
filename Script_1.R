@@ -77,12 +77,12 @@ hist(fish$Pumpkinseed,
      breaks = seq(0, 280, by = 20),
      col = "#2C475C",
      family = "serif",
-     main = "Distribution of Pumpkinseed counts",
+     main = "(A) Distribution of Pumpkinseed counts",
      xlab = "Pumpkinseed per 75 m section")
 abline(v = median(fish$Pumpkinseed), col = "lightpink", lty = 2, lwd = 2)
 abline(v = mean(fish$Pumpkinseed), col = "orange", lty = 2, lwd = 2)
 legend("topright", legend = c("Median", "Mean"),
-       col = c("lightpink", "orange"), lty = 2, lwd = 2, cex = 0.8)
+       col = c("lightpink", "orange"), lty = 4, lwd = 4, cex = 0.8)
 
 # Conclusion: The distribution is right-skewed. 
 # Most reaches had relatively low counts, while a few had very high counts, up 
@@ -93,7 +93,7 @@ legend("topright", legend = c("Median", "Mean"),
 #-------------------- Boxplot and outliers (1.5 x IQR rule) ------------------------
 
 boxplot(fish$Pumpkinseed, col = "#2C475C",
-        main = "Pumpkinseed", ylab = "Pumpkinseed per 75 m section")
+        main = "(B) Pumpkinseed", ylab = "Pumpkinseed per 75 m section")
 
 q1 <- quantile(fish$Pumpkinseed, 0.25)
 q3 <- quantile(fish$Pumpkinseed, 0.75)
